@@ -1,0 +1,11 @@
+{
+  "name": "playnext",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Клиентская часть интернет-ресурса «Современные игровые приставки»",
+  "scripts": {
+    "serve": "node tools/serve.mjs",
+    "start": "node tools/serve.mjs"
+  }
+}

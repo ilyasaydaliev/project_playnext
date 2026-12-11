@@ -1,0 +1,137 @@
+.model__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-2);
+}
+
+.model__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: var(--space-6);
+  align-items: start;
+  margin-bottom: var(--space-6);
+}
+
+.model__figure {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background-color: var(--color-surface);
+  overflow: hidden;
+}
+
+.model__image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.model__caption {
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+
+.model__lead {
+  font-size: var(--text-lg);
+  color: var(--color-muted);
+  margin-bottom: var(--space-4);
+}
+
+.model__price {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  margin-bottom: var(--space-4);
+}
+
+.model__text p + p {
+  margin-top: var(--space-3);
+}
+
+.model__specs {
+  width: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background-color: var(--color-surface);
+  margin-bottom: var(--space-6);
+}
+
+.model__specs caption {
+  caption-side: top;
+  text-align: left;
+  padding: var(--space-3) var(--space-4);
+  font-weight: 600;
+}
+
+.model__specs th,
+.model__specs td {
+  padding: var(--space-2) var(--space-4);
+  border-top: 1px solid var(--color-border);
+  font-size: var(--text-sm);
+  vertical-align: top;
+}
+
+.model__specs th {
+  color: var(--color-muted);
+  white-space: nowrap;
+  width: 1%;
+}
+
+.model__lists {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-5);
+  margin-bottom: var(--space-6);
+}
+
+.model__list {
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background-color: var(--color-surface);
+}
+
+.model__list h3 {
+  margin-bottom: var(--space-2);
+}
+
+.model__list ul {
+  list-style: none;
+  display: grid;
+  gap: var(--space-2);
+}
+
+.model__list li {
+  padding-left: var(--space-4);
+  position: relative;
+}
+
+.model__list li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--color-muted);
+}
+
+.model__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+@media (max-width: 900px) {
+  .model__layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .model__lists {
+    grid-template-columns: 1fr;
+  }
+
+  .model__specs th {
+    white-space: normal;
+  }
+}

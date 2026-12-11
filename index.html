@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PLAYNEXT — современные игровые приставки</title>
+  <meta name="description" content="Гид по современным игровым приставкам PlayStation, Xbox, Nintendo Switch и Steam Deck: характеристики, каталог и сравнение моделей.">
+  <meta name="theme-color" content="#101216">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="css/main.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("playnext-theme");
+        document.documentElement.dataset.theme = saved === "light" ? "light" : "dark";
+      } catch (error) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    })();
+  </script>
+</head>
+<body data-page="home">
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<header class="header">
+  <div class="container header__inner">
+    <a class="header__logo" href="index.html">PLAY<span>NEXT</span></a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a class="nav__link nav__link--active" href="index.html">Главная</a>
+      <a class="nav__link" href="catalog.html">Каталог</a>
+      <a class="nav__link" href="compare.html">Сравнение</a>
+      <a class="nav__link" href="about.html">О проекте</a>
+    </nav>
+    <button class="header__theme" type="button" data-theme-toggle aria-pressed="false" aria-label="Включить светлую тему">
+      <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<section class="container hero">
+  <div>
+    <h1>Современные игровые приставки</h1>
+    <p class="hero__lead">Шесть актуальных моделей четырёх экосистем в одном месте. Сравнивайте характеристики, фильтруйте каталог по бренду и цене и выбирайте консоль под свой сценарий игры — без маркетингового шума.</p>
+    <div class="hero__actions">
+      <a class="button button--primary" href="catalog.html">Смотреть каталог</a>
+      <a class="button" href="compare.html">Сравнить модели</a>
+    </div>
+  </div>
+  <figure class="hero__figure">
+    <img src="assets/img/consoles/playstation-5.jpg" alt="PlayStation 5" width="960" height="720">
+    <figcaption class="hero__caption">PlayStation 5 · фото Wikimedia Commons (CC BY-SA 4.0)</figcaption>
+  </figure>
+</section>
+
+<section class="container section">
+  <h2 class="section__title">Три сценария выбора</h2>
+  <ol class="steps">
+    <li class="steps__item">
+      <h3>Каталог с фильтрами</h3>
+      <p>Поиск по названию, фильтр по бренду и сортировка по цене. Карточки ведут на страницу модели с полными характеристиками.</p>
+    </li>
+    <li class="steps__item">
+      <h3>Сравнение до трёх</h3>
+      <p>Выберите две или три модели и смотрите характеристики рядом. Лучшие значения в строке подсвечиваются автоматически.</p>
+    </li>
+    <li class="steps__item">
+      <h3>Обратная связь</h3>
+      <p>Остались вопросы? Заполните форму на странице «О проекте» — клиентская валидация подскажет, если что-то заполнено неверно.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="container section">
+  <h2 class="section__title">Популярные модели</h2>
+  <div class="grid">
+      <article class="card">
+        <div class="card__media">
+          <img class="card__image" src="assets/img/consoles/playstation-5.jpg" alt="PlayStation 5" loading="lazy">
+        </div>
+        <div class="card__body">
+          <p class="card__meta">
+            <span class="badge">PlayStation</span>
+            <span>2020 · Стационарная</span>
+          </p>
+          <h3 class="card__title"><a href="consoles/playstation-5.html">PlayStation 5</a></h3>
+          <p class="card__tagline">Стандарт домашней консоли для больших экранов</p>
+          <p class="card__footer">
+            <span class="card__price">49 990 ₽</span>
+            <a class="button" href="consoles/playstation-5.html">Подробнее</a>
+          </p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card__media">
+          <img class="card__image" src="assets/img/consoles/xbox-series-x.jpg" alt="Xbox Series X" loading="lazy">
+        </div>
+        <div class="card__body">
+          <p class="card__meta">
+            <span class="badge">Xbox</span>
+            <span>2020 · Стационарная</span>
+          </p>
+          <h3 class="card__title"><a href="consoles/xbox-series-x.html">Xbox Series X</a></h3>
+          <p class="card__tagline">Самый мощный Xbox с дисководом и 4K</p>
+          <p class="card__footer">
+            <span class="card__price">49 990 ₽</span>
+            <a class="button" href="consoles/xbox-series-x.html">Подробнее</a>
+          </p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card__media">
+          <img class="card__image" src="assets/img/consoles/nintendo-switch-2.jpg" alt="Nintendo Switch 2" loading="lazy">
+        </div>
+        <div class="card__body">
+          <p class="card__meta">
+            <span class="badge">Nintendo</span>
+            <span>2025 · Гибридная</span>
+          </p>
+          <h3 class="card__title"><a href="consoles/nintendo-switch-2.html">Nintendo Switch 2</a></h3>
+          <p class="card__tagline">Новое поколение гибрида: 4K на телевизоре и 120 Гц в портативе</p>
+          <p class="card__footer">
+            <span class="card__price">49 990 ₽</span>
+            <a class="button" href="consoles/nintendo-switch-2.html">Подробнее</a>
+          </p>
+        </div>
+      </article>
+  </div>
+</section>
+
+<section class="container section">
+  <h2 class="section__title">Не знаете, с чего начать?</h2>
+  <p class="hero__lead">Откройте каталог, отфильтруйте модели по бренду и бюджету, а затем сравните финалистов в таблице характеристик.</p>
+  <div class="hero__actions">
+    <a class="button button--primary" href="catalog.html">Открыть каталог</a>
+    <a class="button" href="about.html">О проекте</a>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="container footer__inner">
+    <nav class="footer__nav" aria-label="Навигация в подвале">
+      <a href="index.html">Главная</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="compare.html">Сравнение</a>
+      <a href="about.html">О проекте</a>
+      <a href="about.html#feedback">Обратная связь</a>
+    </nav>
+    <p class="footer__note">Учебный проект по дисциплине «Проектирование и разработка клиентских частей интернет-ресурсов». Фотографии консолей — Wikimedia Commons (лицензии CC BY / CC BY-SA), атрибуция в разделе <a href="about.html#sources">«Источники»</a>. Названия консолей и торговые марки принадлежат правообладателям. Цены указаны справочно и не являются публичной офертой.</p>
+    <p class="footer__copy">© 2026 PLAYNEXT</p>
+  </div>
+</footer>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
